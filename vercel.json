@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build:frontend",
+  "buildCommand": "npm install --prefix frontend && npm install --prefix backend && npm run build:frontend",
   "outputDirectory": "frontend/dist",
   "headers": [
     {
@@ -12,5 +12,10 @@
       ]
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
